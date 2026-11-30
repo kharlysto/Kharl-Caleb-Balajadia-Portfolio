@@ -1,0 +1,27 @@
+KHARL CALEB BALAJADIA — FINAL GITHUB PAGES PACKAGE
+
+The website is static. No npm, Node, or build command is needed.
+
+RECOMMENDED: create a PUBLIC GitHub repository named kharlysto.github.io.
+1. Extract this ZIP to a folder on your Mac.
+2. Open the extracted folder, select its CONTENTS (not the enclosing folder and not the ZIP).
+3. Upload index.html, styles.css, script.js, favicon.svg, .nojekyll, assets/, frames/ and the documentation to the repository ROOT.
+4. Confirm that index.html is visible at the top level on the repository's main Code page, not inside another folder.
+5. GitHub > Settings > Pages > Source: Deploy from a branch > main > /(root) > Save.
+6. When deployment finishes, visit https://kharlysto.github.io/.
+
+If you use a repository named portfol instead, the URL is https://kharlysto.github.io/portfol/.
+Do not use an old redirecting index.html at the root.
+
+If GitHub's drag-and-drop interface does not accept directories, upload the files using GitHub Desktop after installing it, or use VS Code with Git once Apple's Command Line Tools are installed. Do not flatten assets/ or frames/: their names and structure are required by the HTML.
+
+HOW TO PREVIEW LOCALLY:
+Open Terminal in the extracted folder, run: python3 -m http.server 5500
+Open http://localhost:5500 in your browser.
+
+WHAT TO UPDATE BEFORE SENDING TO RECRUITERS:
+- LinkedIn currently points to a people search, not a verified personal profile URL.
+- The second project remains an unnamed demonstration until you provide details.
+- Verify all portfolio statements reflect your actual experience.
+
+VIDEO POLICY: All three bundled MP4s have no audio stream; playback is silent.

@@ -21,7 +21,7 @@ Open http://localhost:5500 in your browser.
 
 WHAT TO UPDATE BEFORE SENDING TO RECRUITERS:
 - LinkedIn currently points to a people search, not a verified personal profile URL.
-- The second project remains an unnamed demonstration until you provide details.
+- The MARS and AEC Intelligence entries link to their live sites; update those URLs if they change.
 - Verify all portfolio statements reflect your actual experience.
 
-VIDEO POLICY: All three bundled MP4s have no audio stream; playback is silent.
+VIDEO POLICY: All four bundled MP4s have no audio stream; playback is silent.

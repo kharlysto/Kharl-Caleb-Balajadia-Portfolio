@@ -2,7 +2,7 @@ const menu=document.querySelector('.menu');const nav=document.querySelector('.na
 // Scroll-driven editorial reveals, with accessibility fallback.
 const reduceMotion=window.matchMedia('(prefers-reduced-motion: reduce)').matches;
 if(!reduceMotion && 'IntersectionObserver' in window){
- const targets=document.querySelectorAll('.section-meta,.section-heading,.project-title,.feature-image,.project-description,.screen-grid figure,.decision-list article,.video-card,.second-project,.systems-grid article,.pipeline,.skills-list>div,.parallel-grid,.about-portrait,.about-grid>div,.personal-strip,.tool-note');
+ const targets=document.querySelectorAll('.section-meta,.section-heading,.project-title,.feature-image,.project-description,.screen-grid figure,.decision-list article,.video-card,.systems-grid article,.pipeline,.skills-list>div,.parallel-grid,.about-portrait,.about-grid>div,.personal-strip,.tool-note');
  targets.forEach((el,i)=>{el.classList.add('reveal');el.style.setProperty('--reveal-delay',`${Math.min(i%4,3)*90}ms`)});
  const observer=new IntersectionObserver(entries=>{entries.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in-view');observer.unobserve(e.target)}})},{threshold:.08,rootMargin:'0px 0px -25px 0px'});
  targets.forEach(el=>observer.observe(el));

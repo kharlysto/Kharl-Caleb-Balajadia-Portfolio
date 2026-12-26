@@ -2,7 +2,7 @@ PORTFOLIO QUALITY CHECK — 30 NOV 2026
 
 PASS: index.html exists at ZIP root.
 PASS: local relative image, video, stylesheet and script references resolve.
-PASS: all 3 MP4 video files contain video only (no audio stream).
+PASS: all 4 MP4 video files contain video only (no audio stream).
 PASS: CSS brace counts balanced; JS syntax checked where Node is available.
 PASS: no Apple green-star emoji in HTML; SVG monochrome icons used.
 PASS: ZIP integrity check and each included file size below 25 MiB.
@@ -10,4 +10,4 @@ PASS: site is a static HTML/CSS/JS bundle suitable for GitHub Pages.
 
 NOT VERIFIED: actual visual browser rendering across devices; the available browser environment blocked navigation.
 NOT VERIFIED: live GitHub deployment (requires your repository settings and upload).
-CONTENT TO CONFIRM: LinkedIn direct URL, second project title and details, and the January 2027 target if it changes.
+CONTENT TO CONFIRM: LinkedIn direct URL, the MARS and AEC Intelligence live URLs, and the January 2027 target if it changes.
